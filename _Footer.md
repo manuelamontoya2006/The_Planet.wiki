@@ -1,1 +1,0 @@
-![ESPINA DE PESCADO ]([url=https://postimages.org/][img]https://i.postimg.cc/Z5YSbXFG/Diagrama-de-espina-de-pescado.png[/img][/url])
