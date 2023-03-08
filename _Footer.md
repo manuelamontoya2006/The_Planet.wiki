@@ -1,0 +1,1 @@
+![](https://i.postimg.cc/Z5YSbXFG/Diagrama-de-espina-de-pescado.png)
